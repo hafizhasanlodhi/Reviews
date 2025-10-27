@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>Our Reviews</title>
+ <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+ <style>
+  * {
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+   font-family: "Poppins", sans-serif;
+  }
+
+  body {
+   background: #f1f5f8;
+   color: #102a42;
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+   justify-content: center;
+   height: 100vh;
+  }
+
+  h2 {
+   font-size: 2rem;
+   letter-spacing: 1px;
+  }
+
+  .underline {
+   height: 0.25rem;
+   width: 5rem;
+   background: #49a6e9;
+   margin: 0.5rem auto 2rem auto;
+  }
+
+  .container {
+   background: #fff;
+   width: 90vw;
+   max-width: 600px;
+   padding: 2rem 2.5rem;
+   border-radius: 0.5rem;
+   box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+   text-align: center;
+   transition: 0.3s ease;
+  }
+
+  .container:hover {
+   transform: scale(1.02);
+  }
+
+  #img {
+   height: 100px;
+   width: 100px;
+   border-radius: 50%;
+   object-fit: cover;
+   border: 4px solid #49a6e9;
+   margin-bottom: 1rem;
+  }
+
+  #author {
+   text-transform: capitalize;
+   color: #102a42;
+   font-size: 1.2rem;
+   font-weight: 600;
+  }
+
+  #job {
+   text-transform: uppercase;
+   color: #49a6e9;
+   font-size: 0.85rem;
+   margin-bottom: 0.75rem;
+  }
+
+  #info {
+   color: #617d98;
+   font-size: 0.95rem;
+   margin-bottom: 1rem;
+  }
+
+  .btn-container {
+   margin-bottom: 1rem;
+  }
+
+  .prev-btn,
+  .next-btn {
+   color: #49a6e9;
+   font-size: 1.25rem;
+   background: transparent;
+   border: none;
+   margin: 0 0.5rem;
+   cursor: pointer;
+   transition: 0.3s;
+  }
+
+  .prev-btn:hover,
+  .next-btn:hover {
+   color: #102a42;
+  }
+
+  #random-btn {
+   background: #ebf7ff;
+   color: #49a6e9;
+   border: 1px solid #49a6e9;
+   border-radius: 5px;
+   padding: 0.5rem 1rem;
+   cursor: pointer;
+   transition: 0.3s;
+  }
+
+  #random-btn:hover {
+   background: #49a6e9;
+   color: white;
+  }
+
+  @media (max-width: 768px) {
+   .container {
+    width: 90%;
+    padding: 1.5rem;
+   }
+  }
+ </style>
+</head>
+
+<body>
+
+ <h2>Our Reviews</h2>
+ <div class="underline"></div>
+
+ <article class="container">
+  <img id="img" src="https://randomuser.me/api/portraits/men/75.jpg" alt="person">
+  <h4 id="author">Zakir Khan</h4>
+  <p id="job">Comedian</p>
+  <p id="info">
+   Lorem ipsum dolor sit amet consectetur adipisicing elit.
+   Asperiores repellat officiis minima tempore quibusdam eaque.
+  </p>
+
+  <div class="btn-container">
+   <button class="prev-btn"><i class="fas fa-chevron-left"></i></button>
+   <button class="next-btn"><i class="fas fa-chevron-right"></i></button>
+  </div>
+
+  <button id="random-btn">Surprise Me</button>
+ </article>
+ <script src="aap.js"></script>
+</body>
+
+</html>
