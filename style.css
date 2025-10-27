@@ -1,0 +1,127 @@
+/* ---------- RESET & BASICS ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background-color: #f1f5f8;
+  color: #102a42;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+/* ---------- HEADING ---------- */
+h2 {
+  font-size: 2rem;
+  text-transform: capitalize;
+  letter-spacing: 1px;
+  margin-bottom: 0.5rem;
+}
+
+.underline {
+  height: 0.25rem;
+  width: 5rem;
+  background: #49a6e9;
+  margin-bottom: 2rem;
+  border-radius: 5px;
+}
+
+/* ---------- MAIN CARD ---------- */
+#main {
+  background: #fff;
+  width: 90vw;
+  max-width: 600px;
+  padding: 2rem 2.5rem;
+  border-radius: 0.5rem;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+#main:hover {
+  transform: scale(1.02);
+}
+
+/* ---------- IMAGE ---------- */
+#img {
+  height: 100px;
+  width: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #49a6e9;
+  margin-bottom: 1rem;
+}
+
+/* ---------- NAME & TEXT ---------- */
+#name {
+  text-transform: capitalize;
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #102a42;
+}
+
+#info {
+  color: #617d98;
+  font-size: 0.95rem;
+  margin: 1rem 0 1.5rem 0;
+}
+
+/* ---------- BUTTON CONTAINER ---------- */
+#main div {
+  margin-bottom: 1rem;
+}
+
+/* ---------- ICON BUTTONS ---------- */
+button {
+  cursor: pointer;
+}
+
+#prev,
+#next {
+  color: #49a6e9;
+  background: transparent;
+  border: none;
+  font-size: 1.25rem;
+  margin: 0 0.5rem;
+  transition: 0.3s;
+}
+
+#prev:hover,
+#next:hover {
+  color: #102a42;
+  transform: scale(1.2);
+}
+
+/* ---------- SURPRISE BUTTON ---------- */
+#random {
+  background: #ebf7ff;
+  color: #49a6e9;
+  border: 1px solid #49a6e9;
+  border-radius: 5px;
+  padding: 0.5rem 1rem;
+  font-size: 0.9rem;
+  transition: 0.3s;
+}
+
+#random:hover {
+  background: #49a6e9;
+  color: #fff;
+}
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width: 768px) {
+  #main {
+    width: 90%;
+    padding: 1.5rem;
+  }
+
+  #info {
+    font-size: 0.9rem;
+  }
+}
